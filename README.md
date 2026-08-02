@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-This privacy policy applies to the Goals Calendar Motivation app for mobile devices, together with any related services operated by Tjx (collectively, the "Application"). Tjx is hereby referred to as the "Service Provider".
+This privacy policy applies to the Goals Calendar Motivation app for mobile devices, together with any related services operated by Goals Calendar Motivation (collectively, the "Application"). Goals Calendar Motivation is hereby referred to as the "Service Provider".
 
 **Information Collection and Use**
 
